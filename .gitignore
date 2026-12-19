@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded audio and personal recordings
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-bg text-slate-50 font-sans antialiased;overflow-x:hidden}
+.panel{@apply bg-card border border-slate-400/15 rounded-xl p-5}
+.btn{@apply inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium bg-brand hover:bg-electric transition-colors disabled:opacity-40}
+.btn-ghost{@apply inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border border-slate-400/20 hover:bg-elev transition-colors}
+.demo-tag{@apply text-[10px] font-semibold tracking-wider px-2 py-0.5 rounded bg-warn/15 text-warn border border-warn/30}
+.input{@apply w-full bg-bg2 border border-slate-400/20 rounded-lg px-3 py-2 text-sm outline-none focus:border-brand}
+html{scroll-behavior:smooth}
+@keyframes wave{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.wave-bar{transform-origin:center;animation:wave 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.wave-bar{animation:none}html{scroll-behavior:auto}}
